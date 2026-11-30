@@ -1,0 +1,42 @@
+{
+ "steps": 25000,
+ "machine": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "cpu": "x86_64"
+ },
+ "runs": {
+  "base15/perm/seed0": {
+   "accuracy": 0.85656,
+   "fingerprint": "164f5876b33a39b5",
+   "test": 0.9082,
+   "open": {}
+  },
+  "echo/perm/seed0": {
+   "accuracy": 0.85656,
+   "fingerprint": "164f5876b33a39b5",
+   "test": 0.9082,
+   "open": {
+    "open_sewc": 1.0,
+    "open_recenter": 1.0,
+    "open_hadiqa": 0.0
+   }
+  },
+  "base15/label/seed0": {
+   "accuracy": 0.88692,
+   "fingerprint": "7376f759112f1d05",
+   "test": null,
+   "open": {}
+  },
+  "echo/label/seed0": {
+   "accuracy": 0.88692,
+   "fingerprint": "7376f759112f1d05",
+   "test": null,
+   "open": {
+    "open_sewc": 1.0,
+    "open_recenter": 1.0,
+    "open_hadiqa": 0.0
+   }
+  }
+ }
+}
