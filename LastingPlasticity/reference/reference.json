@@ -1,0 +1,130 @@
+{
+ "steps": 25000,
+ "machine": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "cpu": "x86_64"
+ },
+ "runs": {
+  "base15/perm/seed0": {
+   "accuracy": 0.85656,
+   "fingerprint": "164f5876b33a39b5",
+   "test": 0.9082,
+   "open": {},
+   "mcore_held": null
+  },
+  "couple/perm/seed0": {
+   "accuracy": 0.85656,
+   "fingerprint": "164f5876b33a39b5",
+   "test": 0.9082,
+   "open": {
+    "open_sewc": 1.0,
+    "open_recenter": 1.0,
+    "open_hadiqa": 0.0
+   },
+   "mcore_held": null
+  },
+  "base16/perm/seed0": {
+   "accuracy": 0.85808,
+   "fingerprint": "1178344f4f279cce",
+   "test": 0.903,
+   "open": {
+    "open_sewc": 1.0,
+    "open_recenter": 1.0,
+    "open_hadiqa": 0.0
+   },
+   "mcore_held": 0.52705
+  },
+  "base17/perm/seed0": {
+   "accuracy": 0.85148,
+   "fingerprint": "3e629764d44fa308",
+   "test": 0.913,
+   "open": {
+    "open_sewc": 1.0,
+    "open_recenter": 1.0,
+    "open_hadiqa": 0.0,
+    "open_reins": 0.78452,
+    "open_univocal": 0.78452,
+    "open_habitus": 0.78452,
+    "open_transit": 0.80188
+   },
+   "mcore_held": 0.5141
+  },
+  "echo/perm/seed0": {
+   "accuracy": 0.85084,
+   "fingerprint": "458d2178f9e22b89",
+   "test": 0.9086,
+   "open": {
+    "open_sewc": 1.0,
+    "open_recenter": 1.0,
+    "open_hadiqa": 0.0,
+    "open_reins": 0.78365,
+    "open_univocal": 0.78365,
+    "open_habitus": 0.78365,
+    "open_transit": 0.80173,
+    "open_pool": 0.0
+   },
+   "mcore_held": 0.51739
+  },
+  "base15/label/seed0": {
+   "accuracy": 0.88692,
+   "fingerprint": "7376f759112f1d05",
+   "test": null,
+   "open": {},
+   "mcore_held": null
+  },
+  "couple/label/seed0": {
+   "accuracy": 0.88692,
+   "fingerprint": "7376f759112f1d05",
+   "test": null,
+   "open": {
+    "open_sewc": 1.0,
+    "open_recenter": 1.0,
+    "open_hadiqa": 0.0
+   },
+   "mcore_held": null
+  },
+  "base16/label/seed0": {
+   "accuracy": 0.88692,
+   "fingerprint": "7376f759112f1d05",
+   "test": null,
+   "open": {
+    "open_sewc": 1.0,
+    "open_recenter": 1.0,
+    "open_hadiqa": 0.0
+   },
+   "mcore_held": 0.0
+  },
+  "base17/label/seed0": {
+   "accuracy": 0.88692,
+   "fingerprint": "7376f759112f1d05",
+   "test": null,
+   "open": {
+    "open_sewc": 1.0,
+    "open_recenter": 1.0,
+    "open_hadiqa": 0.0,
+    "open_reins": 0.0,
+    "open_univocal": 0.0,
+    "open_habitus": 0.0,
+    "open_transit": 0.0
+   },
+   "mcore_held": 0.0
+  },
+  "echo/label/seed0": {
+   "accuracy": 0.88548,
+   "fingerprint": "1db41112e67ec55e",
+   "test": null,
+   "open": {
+    "open_sewc": 1.0,
+    "open_recenter": 1.0,
+    "open_hadiqa": 0.0,
+    "open_reins": 0.0,
+    "open_univocal": 0.0,
+    "open_habitus": 0.0,
+    "open_transit": 0.0,
+    "open_pool": 0.0
+   },
+   "mcore_held": 0.0
+  }
+ }
+}

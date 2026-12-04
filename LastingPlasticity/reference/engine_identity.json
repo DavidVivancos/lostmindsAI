@@ -1,0 +1,131 @@
+{
+ "what": "base15, the couple learner (base15 + al-Tusi's couple), base16 (+ Marie de France's mcore), base17 (+ the pair of Aquinas's habitus, Duns Scotus's univocal and John the Blind's reins, and Ibn al-Nafis's transit around layer 3) and Echo (the search's base18: base17 with univocal turned 0.5, Ibn Taymiyya's mihakk read-out pooled with samanvaya and Araniko's canon behind the named gate), seed 0, 150,000 examples, MNIST perm and label. Engines: nasday-017 for base15, couple and base16; nasday-019 for base17 (also re-run under nasday-020 on label: same sha); nasday-020 for Echo (genome 830178d488 of harvest_020 with univocal turned 0.5 as in 2ef7d73a78). On label the named gate opened for about 30% of the run (after the first 100,000 examples), so the pooled read-out's open path is covered. EMNIST is not in this check (no EMNIST files on the checking machine). Same machine (Python 3.13, NumPy 2.5.3). sha = sha1 of the float64 losses of every example (first 16 hex digits). On label, base16's and base17's sha equal the couple learner's.",
+ "runs": {
+  "base15/label": {
+   "engine": {
+    "accuracy": 0.9418733333333333,
+    "sha": "111c1fbb76ad01fa"
+   },
+   "package": {
+    "accuracy": 0.9418733333333333,
+    "sha": "111c1fbb76ad01fa"
+   },
+   "identical": true
+  },
+  "base15/perm": {
+   "engine": {
+    "accuracy": 0.8522266666666667,
+    "sha": "5b15526bfed20786"
+   },
+   "package": {
+    "accuracy": 0.8522266666666667,
+    "sha": "5b15526bfed20786"
+   },
+   "identical": true
+  },
+  "couple/label": {
+   "engine": {
+    "accuracy": 0.94278,
+    "sha": "df16036fc009854e"
+   },
+   "package": {
+    "accuracy": 0.94278,
+    "sha": "df16036fc009854e"
+   },
+   "identical": true
+  },
+  "couple/perm": {
+   "engine": {
+    "accuracy": 0.8522266666666667,
+    "sha": "5b15526bfed20786"
+   },
+   "package": {
+    "accuracy": 0.8522266666666667,
+    "sha": "5b15526bfed20786"
+   },
+   "identical": true
+  },
+  "base16/perm": {
+   "engine": {
+    "accuracy": 0.8515933333333333,
+    "sha": "fad2461323d2fbad"
+   },
+   "package": {
+    "accuracy": 0.8515933333333333,
+    "sha": "fad2461323d2fbad"
+   },
+   "identical": true,
+   "mcore_held": 0.63518,
+   "engine_019": {
+    "accuracy": 0.8515933333333333,
+    "sha": "fad2461323d2fbad"
+   }
+  },
+  "base16/label": {
+   "engine": {
+    "accuracy": 0.94278,
+    "sha": "df16036fc009854e"
+   },
+   "package": {
+    "accuracy": 0.94278,
+    "sha": "df16036fc009854e"
+   },
+   "identical": true,
+   "mcore_held": 0.0
+  },
+  "base17/perm": {
+   "engine": {
+    "accuracy": 0.8639266666666666,
+    "sha": "7f7345ae413459a8"
+   },
+   "package": {
+    "accuracy": 0.8639266666666666,
+    "sha": "7f7345ae413459a8"
+   },
+   "identical": true
+  },
+  "base17/label": {
+   "engine": {
+    "accuracy": 0.94278,
+    "sha": "df16036fc009854e"
+   },
+   "package": {
+    "accuracy": 0.94278,
+    "sha": "df16036fc009854e"
+   },
+   "identical": true,
+   "engine_020": {
+    "accuracy": 0.94278,
+    "sha": "df16036fc009854e"
+   }
+  },
+  "echo/perm": {
+   "engine": {
+    "accuracy": 0.8602866666666666,
+    "sha": "6c8e5b850f50a500"
+   },
+   "package": {
+    "accuracy": 0.8602866666666666,
+    "sha": "6c8e5b850f50a500"
+   },
+   "identical": true
+  },
+  "echo/label": {
+   "engine": {
+    "accuracy": 0.9432266666666667,
+    "sha": "47f034e8a9a931ca"
+   },
+   "package": {
+    "accuracy": 0.9432266666666667,
+    "sha": "47f034e8a9a931ca"
+   },
+   "identical": true,
+   "named_gate_open": 0.29835
+  }
+ },
+ "fleet_reference": {
+  "base15/perm": 0.85302,
+  "base15/label": 0.94179,
+  "note": "the 30-box fleet (NumPy 2.5.0, AMD EPYC) at 150,000 examples, seed 0; another machine, so equal only to about 1e-3 (perm) and 1e-4 (label)"
+ }
+}
